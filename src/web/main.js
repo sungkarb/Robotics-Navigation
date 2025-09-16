@@ -1,4 +1,3 @@
-apiKey = "AIzaSyBYLE1otBhW67gNoPXh3V3-Ig7raC-50QU"
 const script = document.createElement("script")
 script.src = `https://maps.googleapis.com/maps/api/js?key=${apiKey}`;
 document.head.appendChild(script);
